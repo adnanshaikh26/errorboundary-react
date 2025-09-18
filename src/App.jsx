@@ -1,27 +1,45 @@
 import './App.css';
 
+
+const navStyle = {
+  background: '#4F8A8B',
+  padding: '1rem',
+  color: 'white',
+};
+const asideStyle = {
+  background: '#FBD46D',
+  padding: '1rem',
+  minWidth: '150px',
+};
+const mainStyle = {
+  background: '#F76B8A',
+  padding: '1rem',
+  flex: 1,
+};
+const footerStyle = {
+  background: '#24305E',
+  padding: '1rem',
+  color: 'white',
+  textAlign: 'center',
+};
+const layoutStyle = {
+  display: 'flex',
+  minHeight: '80vh',
+};
+
 function App() {
+  null.show()
+  const clickHandler =()=>{
+    console.log("Clicked")
+  }
   return (
     <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
-      </header>
+      <nav style={navStyle} onClick={clickHandler}>Navigation</nav>
+      <div style={layoutStyle}>
+        <aside style={asideStyle}>Aside</aside>
+        <main style={mainStyle}>Main Content</main>
+      </div>
+      <footer style={footerStyle}>Footer</footer>
     </div>
   );
 }
